@@ -1,0 +1,23 @@
+
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <title>Bienvenue</title>
+    <style>
+        body {
+            background-color: #ff7a00;
+            color: white;
+            font-family: Arial, sans-serif;
+            text-align: center;
+            padding-top: 150px;
+        }
+    </style>
+</head>
+<body>
+    <h1>Coucou !</h1>
+    <p>Bravo d'être arrivé jusqu'ici, mais ça ne fait que commencer.</p>
+    <p>Je suis une plateforme communautaire, plutôt orange.</p>
+    <p>Je fais un test de ton nouveau lecteur MP3.</p>
+</body>
+</html>
